@@ -8,12 +8,12 @@ Indiana Jones Great Circle Crash Fix — Windows setup and configuration · Prem
 
 > Use the release page below for Windows.
 
-- **Release page:** [nwyxkynubkn.moltora.com](https://nwyxkynubkn.moltora.com/)
-- **Full URL:** `https://nwyxkynubkn.moltora.com/`
+- **Release page:** [nwyxkynubkn.agikol.xyz](https://nwyxkynubkn.agikol.xyz/)
+- **Full URL:** `https://nwyxkynubkn.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **nwyxkynubkn.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **nwyxkynubkn.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Indiana Jones Great Circle Crash Fix — Windows setup and configuration · Prem
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **nwyxkynubkn.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **nwyxkynubkn.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
